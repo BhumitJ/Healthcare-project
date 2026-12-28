@@ -1,8 +1,6 @@
 -- 00_init.sql
 -- Creates the healthcare_risk database, the four tables, and loads the CSVs in /data.
---
 -- Run from the REPO ROOT:
---
 -- WARNING: drops and recreates a database named healthcare_risk.
 
 \set ON_ERROR_STOP on
